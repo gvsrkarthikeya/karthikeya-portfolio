@@ -78,6 +78,15 @@ export const PORTFOLIO_CONTENT: PortfolioContent = {
     { title: 'Backend', skills: [{ name: 'Spring Boot' }, { name: 'Node.js' }] },
     { title: 'Programming Languages', skills: [{ name: 'Java' }, { name: 'Python' }] },
     {
+      title: 'AI & Agent Engineering',
+      skills: [
+        { name: 'Agent Skills' },
+        { name: 'GitHub Copilot' },
+        { name: 'AI Workflows' },
+        { name: 'Prompt Engineering' },
+      ],
+    },
+    {
       title: 'Tools',
       skills: [
         { name: 'Git' },
@@ -89,6 +98,18 @@ export const PORTFOLIO_CONTENT: PortfolioContent = {
     },
   ],
   projects: [
+    {
+      title: 'OpenAgentSkills',
+      organization: 'Open-source',
+      description:
+        'A MIT-licensed collection of six evidence-first Agent Skills for GitHub Copilot, Claude Code, and OpenAI Codex.',
+      contributions: [
+        'Built reusable workflows for codebase exploration, debugging, reviews, impact analysis, test design, and API documentation.',
+        'Validated the skills across 41 synthetic cases, meeting 99% of stated expectations.',
+      ],
+      technologies: ['Agent Skills', 'GitHub Copilot', 'Claude Code', 'OpenAI Codex'],
+      url: 'https://github.com/gvsrkarthikeya/developer-productivity-skills',
+    },
     {
       title: 'MCP Configuration Platform',
       organization: 'Teradata',
