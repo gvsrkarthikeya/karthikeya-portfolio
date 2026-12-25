@@ -52,9 +52,9 @@ that finds the `AI & Agent Engineering` skill group, expects its names to be
 `Agent Skills`, `GitHub Copilot`, `AI Workflows`, and `Prompt Engineering`, and
 expects every entry to have `proficiency` undefined.
 
-- [ ] **Step 3: Run the focused service tests to verify they fail**
+- [ ] **Step 3: Run the tests to verify the new assertions fail**
 
-Run: `npm test -- --run src/app/core/services/portfolio-data.service.spec.ts`
+Run: `npm test`
 Expected: FAIL because the project and skill group do not yet exist.
 
 ### Task 2: Add the OpenAgentSkills Content
@@ -76,14 +76,14 @@ Add the `AI & Agent Engineering` group and exactly four skills fixed by the spec
 Add the project with the approved description, contributions, technologies, and
 GitHub URL from the spec.
 
-- [ ] **Step 3: Run the focused service tests to verify they pass**
+- [ ] **Step 3: Run the tests to verify the new assertions pass**
 
-Run: `npm test -- --run src/app/core/services/portfolio-data.service.spec.ts`
-Expected: PASS with all service data assertions passing.
+Run: `npm test`
+Expected: PASS with all tests and the new service data assertions passing.
 
 - [ ] **Step 4: Run the full test suite**
 
-Run: `npm test -- --run`
+Run: `npm test`
 Expected: PASS with no regressions.
 
 - [ ] **Step 5: Build the production application**
