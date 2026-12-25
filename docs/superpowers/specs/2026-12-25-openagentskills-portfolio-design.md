@@ -38,11 +38,11 @@ Project:
 
 - Title: `OpenAgentSkills`
 - Organization: `Open-source`
-- Description: A MIT-licensed collection of six evidence-first Agent Skills for
+- Description: An MIT-licensed collection of six evidence-first Agent Skills for
   GitHub Copilot, Claude Code, and OpenAI Codex.
 - Contributions:
   - `Built reusable workflows for codebase exploration, debugging, reviews, impact analysis, test design, and API documentation.`
-  - `Validated the skills across 41 synthetic cases, meeting 99% of stated expectations.`
+  - `Tested on 41 synthetic cases; agents following the skills met 99% of author-defined expectations.`
 - Technologies: `Agent Skills`, `GitHub Copilot`, `Claude Code`, `OpenAI Codex`
 - URL: `https://github.com/gvsrkarthikeya/developer-productivity-skills`
 

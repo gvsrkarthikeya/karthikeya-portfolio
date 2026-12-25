@@ -42,12 +42,10 @@ describe('PortfolioDataService', () => {
 
     expect(project.title).toBe('OpenAgentSkills');
     expect(project.organization).toBe('Open-source');
-    expect(project.url).toBe(
-      'https://github.com/gvsrkarthikeya/developer-productivity-skills',
-    );
+    expect(project.url).toBe('https://github.com/gvsrkarthikeya/developer-productivity-skills');
     expect(project.technologies).toContain('Agent Skills');
     expect(project.contributions).toContain(
-      'Validated the skills across 41 synthetic cases, meeting 99% of stated expectations.',
+      'Tested on 41 synthetic cases; agents following the skills met 99% of author-defined expectations.',
     );
   });
 
