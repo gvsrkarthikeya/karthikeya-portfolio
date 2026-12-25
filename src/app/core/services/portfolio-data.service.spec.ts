@@ -37,6 +37,32 @@ describe('PortfolioDataService', () => {
     expect(previous.every((role) => role.endDate !== undefined)).toBe(true);
   });
 
+  it('features OpenAgentSkills as a linked open-source project', () => {
+    const project = service.content.projects[0];
+
+    expect(project.title).toBe('OpenAgentSkills');
+    expect(project.organization).toBe('Open-source');
+    expect(project.url).toBe('https://github.com/gvsrkarthikeya/developer-productivity-skills');
+    expect(project.technologies).toContain('Agent Skills');
+    expect(project.contributions).toContain(
+      'Tested on 41 synthetic cases; agents following the skills met 99% of author-defined expectations.',
+    );
+  });
+
+  it('includes AI and agent engineering skills without proficiency levels', () => {
+    const group = service.content.skillGroups.find(
+      ({ title }) => title === 'AI & Agent Engineering',
+    );
+
+    expect(group?.skills.map(({ name }) => name)).toEqual([
+      'Agent Skills',
+      'GitHub Copilot',
+      'AI Workflows',
+      'Prompt Engineering',
+    ]);
+    expect(group?.skills.every((skill) => skill.proficiency === undefined)).toBe(true);
+  });
+
   it('never publishes a phone number', () => {
     const serialized = JSON.stringify(service.content);
 
